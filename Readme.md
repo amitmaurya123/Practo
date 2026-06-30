@@ -1,3 +1,5 @@
+Problem: https://github.com/shubhamharitash/FlipFin
+
 FlipFin/FlipMed
 
 Context: We are required to build an app that lets patients connect to doctors and book appointments. The day is divided into time slots of 30 mins each, starting from 9 am to 9 pm. Doctors can login to the portal and declare their availability for the given day in terms of slots. Patients can login and book appointments/ cancel existing appointments. For simplicity you can assume that the doctors’ availability is declared for that particular day only.
